@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -660,7 +661,7 @@
 
     .payment-modal-methods {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 10px;
       margin: 15px 0;
     }
@@ -783,9 +784,8 @@
 
         <div class="section-title" style="margin-top: 10px;">Select Payment Method</div>
         <div class="payment-modal-methods">
-          <div class="pay-method-card selected" onclick="selectPay(this)">💳 Card</div>
-          <div class="pay-method-card" onclick="selectPay(this)">📱 GCash/PayMaya</div>
-          <div class="pay-method-card" onclick="selectPay(this)">💵 Counter Cash</div>
+          <div class="pay-method-card selected" onclick="selectPay(this)">📱 GCash</div>
+          <div class="pay-method-card" onclick="selectPay(this)">💳 Maya (PayMaya)</div>
         </div>
 
         <button class="btn-review-pay" style="width: 100%;" onclick="processPayment()">
@@ -1026,3 +1026,4 @@
   </script>
 </body>
 </html>
+```
