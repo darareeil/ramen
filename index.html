@@ -954,7 +954,7 @@
           </div>
           <div class="card-details">
             <h3 class="item-title">${item.name}</h3>
-            <p class="item-desc">${item.desc}</p>
+            ${item.cat === 'drinks' ? '' : `<p class="item-desc">${item.desc}</p>`}
             <div class="card-footer">
               <span class="item-price">₱${item.price}</span>
             </div>
